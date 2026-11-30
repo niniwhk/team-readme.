@@ -6,7 +6,7 @@ This repository is for our branching and merge conflict activity.
 | Name |Role| Github Username |
 | ---- | ---- |--- |
 | Denise Musa | Dev 1 | [@nico](https://github.com/niniwhk)|
-| Harlyn Sales | Dev 2 | [@Treachan](https://github.com/hkbsales30-eng)|
+| Harlyn Sales | Dev 2 | [@Treacham](https://github.com/hkbsales30-eng)|
 
 
 ## Contact
