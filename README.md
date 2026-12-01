@@ -1,6 +1,6 @@
 # Denise and Harlyn's Team
 ## About
-This repository is for our branching and merge conflict activity.
+We are Harlyn Kate Sales and Denise Theana Musa, grade 9 students from PSHS-SRC.
 
 ## Members
 | Name |Role| Github Username |
