@@ -1,6 +1,6 @@
 # Denise and Harlyn's Team
 ## About
-This repository is for our branching and merge conflict activity.
+We are Grade 9 students from Section Potassium, learning GitHub and collaborative programming under our instructor, sir Kyle.
 
 ## Members
 | Name |Role| Github Username |
