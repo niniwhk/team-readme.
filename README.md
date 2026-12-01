@@ -7,7 +7,12 @@ We are Grade 9 students from Section Potassium, learning GitHub and collaborativ
 | ---- | ---- |--- |
 | Denise Musa | Dev 1 | [@nico](https://github.com/niniwhk)|
 | Harlyn Sales | Dev 2 | [@Treacham](https://github.com/hkbsales30-eng)|
+## Meeting Schedule
 
+| Day | Time |
+|---|---|
+| Monday | 9:00 AM |
+| Wednesday | 2:00 PM |
 
 
 ## Contact
